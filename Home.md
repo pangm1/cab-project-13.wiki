@@ -4,7 +4,7 @@ Offers initial ideas on:
 * Why that data will be valuable
 * How the data could help them identify sustainability problems and lead to proposals to create positive change
 
-Find it [here] ()
+Find it [here](https://youtu.be/dO2Fo7_ZFm0)
 
 ---
 ### Written Proposal
@@ -61,7 +61,7 @@ Find it [here](../../blob/master/docs/Phase%20IV.pdf)
 ### Video Demonstration
 Explains the problem we sought to explore, demonstrating the database and its interface, and outlining the solution we proposed to create positive change.
 
-Find it [here] ()
+Find it [here](https://youtu.be/M_pTvb2QLC0)
 
 ---
 ### Final Report
