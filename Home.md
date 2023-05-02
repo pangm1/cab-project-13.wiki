@@ -60,9 +60,11 @@ Find it [here](../../blob/master/docs/Phase%20IV.pdf)
 ---
 ### Video Demonstration
 Explains the problem we sought to explore, demonstrating the database and its interface, and outlining the solution we proposed to create positive change.
+
 Find it [here] ()
 
 ---
 ### Final Report
-Contain all of the elements we addressed in the earlier Phases, revised and supplemented as need to make them stronger. As well as our group's proposal to improve municipal sustainability based on the data we have analyzed, and any additional research on the question. 
+Contains all of the elements we addressed in the earlier Phases, revised and supplemented as needed to make them stronger. As well as our group's proposal to improve municipal sustainability based on the data we have analyzed, and any additional research on the question. 
+
 Find it [here] ()
